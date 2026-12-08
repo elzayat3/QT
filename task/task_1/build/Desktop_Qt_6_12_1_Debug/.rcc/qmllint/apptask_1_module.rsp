@@ -1,0 +1,14 @@
+-I
+/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT/task/task_1/build/Desktop_Qt_6_12_1_Debug
+-I
+/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT/task/task_1/build/Desktop_Qt_6_12_1_Debug/task_1
+-I
+/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT/task/task_1/build/Desktop_Qt_6_12_1_Debug
+-I
+/home/elzayat/Qt/6.12.1/gcc_64/qml
+--resource
+/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT/task/task_1/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_task_1.qrc
+--resource
+/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT/task/task_1/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/apptask_1_raw_qml_0.qrc
+--module
+task_1

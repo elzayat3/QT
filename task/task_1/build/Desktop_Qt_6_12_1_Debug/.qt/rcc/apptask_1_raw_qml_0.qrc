@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/task_1/">
+    <file alias="Main.qml">/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT/task/task_1/Main.qml</file>
+  </qresource>
+</RCC>
+

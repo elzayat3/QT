@@ -1,0 +1,7 @@
+module task_1
+export 254.254
+typeinfo apptask_1.qmltypes
+prefer :/qt/qml/task_1/
+Main 254.0 Main.qml
+depends QtQuick
+
